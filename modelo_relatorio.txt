@@ -1,0 +1,29 @@
+MODELO DE TEXTO PARA A ENTREGA
+
+1) Metricas observadas
+Mapa facil:
+- Passos: 16
+- Limpezas: 3
+- Bloqueios: 0
+- Porcentagem removida: 100,00%
+
+Mapa medio:
+- Passos: 160
+- Limpezas: 5
+- Bloqueios: 0
+- Porcentagem removida: 62,50%
+
+Mapa dificil:
+- Passos: 300
+- Limpezas: 7
+- Bloqueios: 0
+- Porcentagem removida: 63,64%
+
+Observacao: o tempo de CPU pode variar de um computador para outro.
+
+2) Duas decisoes explicadas do modo passo-a-passo
+- No passo 3 do mapa facil, o robo executou MOVER LESTE pela Regra 2, porque havia sujeira no vizinho leste. Isso mostra que a prioridade da sujeira vizinha eh maior do que a varredura normal.
+- No passo 4 do mapa facil, o robo executou LIMPAR pela Regra 1, porque a celula atual estava suja. Essa eh a regra de maior prioridade e por isso o robo limpa antes de tentar qualquer deslocamento.
+
+3) Comentario sobre limitacoes do agente reflex
+O agente reflex toma decisoes apenas com base no estado atual do ambiente. Por isso, ele nao planeja o melhor caminho e nao garante a menor quantidade de passos. Em mapas com muitos obstaculos, ele pode deixar partes da grade sem limpar dentro do limite T. Outra limitacao eh que ele nao possui memoria completa do ambiente, entao nao sabe quais regioes ja foram exploradas da melhor forma. Assim, apesar de ser simples e rapido, ele pode ser menos eficiente do que um agente com memoria ou planejamento.
